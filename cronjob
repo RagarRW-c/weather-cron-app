@@ -1,0 +1,1 @@
+0 4 * * * root pyton /app/fetch_weather.py >> /app/logs/cron.log 2>&1 
